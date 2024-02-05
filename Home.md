@@ -1,0 +1,1 @@
+Welcome by the wiki of Lynn's Travel Blog. A web application that gives you inspiration for your next trip!
