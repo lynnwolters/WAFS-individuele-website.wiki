@@ -1,5 +1,3 @@
-# Proces
-
 ## Sketches
 
 ## Prototype
