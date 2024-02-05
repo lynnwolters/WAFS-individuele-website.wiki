@@ -1,4 +1,4 @@
-# Proces individual app
+# Proces
 
 ## Sketches
 
