@@ -1,4 +1,2 @@
-# Logbook
-
-### Monday 05-02-2024
+## Monday 05-02-2024
 
