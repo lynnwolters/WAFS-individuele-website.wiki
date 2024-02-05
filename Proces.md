@@ -14,7 +14,7 @@ Lynn's Travel Blog
 
 ## Sketches
 
-## Prototype
+## Wireframe
 
 ![Frame 1](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/918df747-4be5-4178-8d40-efacac590768)
 ![Frame 2](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/f36a7d5e-66c3-478d-9227-0aa6589481ca)
