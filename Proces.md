@@ -27,5 +27,7 @@ Lynn's Travel Blog
 ![Frame 4](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/648d449d-1c78-4f1e-b95e-fef8abd60f1c)
 ![Frame 5](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/bc8ef178-c099-44ec-b1ff-36c40cc53ee4)
 
+## Design
+
 ## Breakdown sketch
 
