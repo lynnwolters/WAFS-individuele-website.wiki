@@ -14,6 +14,13 @@ Lynn's Travel Blog
 
 ## Sketches
 
+![IMG_1495](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/5d990d73-8476-4e18-b6e6-cb39476da041)
+![IMG_1496](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/80976ea0-59f2-449d-a7aa-f4e28dca6e33)
+!
+![IMG_1498](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/b24e4134-d9c7-4624-b40e-a2d9b67b63e3)
+[IMG_1497](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/cb1ca72a-d6c4-43f2-91ad-8ee9487a4fb1)
+
+
 ## Wireframe
 
 ![Frame 1](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/918df747-4be5-4178-8d40-efacac590768)
