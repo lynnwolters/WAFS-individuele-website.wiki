@@ -14,12 +14,10 @@ Lynn's Travel Blog
 
 ## Sketches
 
-![IMG_1495](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/5d990d73-8476-4e18-b6e6-cb39476da041)
-![IMG_1496](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/80976ea0-59f2-449d-a7aa-f4e28dca6e33)
-!
-![IMG_1498](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/b24e4134-d9c7-4624-b40e-a2d9b67b63e3)
-[IMG_1497](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/cb1ca72a-d6c4-43f2-91ad-8ee9487a4fb1)
-
+![IMG_1495](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/910ffa4c-109c-4d81-9a2b-0ceeef6676f0)
+![IMG_1496](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/fd12d5f1-beb7-4247-b368-014f9db598fc)
+![IMG_1497](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/b241eaba-1af8-4bbe-9107-6044fafaf8a1)
+![IMG_1498](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/4690c8d9-2184-45e1-a877-cbd360278843)
 
 ## Wireframe
 
