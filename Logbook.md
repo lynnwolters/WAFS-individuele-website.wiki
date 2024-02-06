@@ -4,3 +4,5 @@ Today I came up with the concept of my individual web app, I thought of the name
 
 ## Tuesday 06-02-2024
 
+I finished the design for my application, made a breakdown sketch for semantic HTML and started coding today.
+
