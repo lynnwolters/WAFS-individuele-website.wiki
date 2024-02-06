@@ -2,3 +2,5 @@
 
 Today I came up with the concept of my individual web app, I thought of the name, created a list of requirements and made sketches. After that I turned the sketches into a wireframe in Figma. 
 
+## Tuesday 06-02-2024
+
