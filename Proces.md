@@ -6,7 +6,7 @@ After we discussed what data we wanted to collect as a team, I started to think 
 
 ## Name
 
-Lynn's Travel Blog 
+Travellin.
 
 ## List of requirements
 
