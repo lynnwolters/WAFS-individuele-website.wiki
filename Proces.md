@@ -29,5 +29,7 @@ Lynn's Travel Blog
 
 ## Design
 
+![design](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/173e676a-3001-40be-b1ae-d490dbdf5054)
+
 ## Breakdown sketch
 
