@@ -1,3 +1,5 @@
+# Design
+
 ## Concept
 
 After we discussed what data we wanted to collect as a team, I started to think about my own individual web app. Our subject is travelling so my idea is to create a travel blog that gives people inspiration for their next trip. The idea is to blog my own travel experiences but also the items that are still on my bucketlist. By bringing these two together I hope to inspire visitors for their next trip. 
@@ -32,4 +34,8 @@ Lynn's Travel Blog
 ![design](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/173e676a-3001-40be-b1ae-d490dbdf5054)
 
 ## Breakdown sketch
+
+# Development
+
+## Data fetching method
 
