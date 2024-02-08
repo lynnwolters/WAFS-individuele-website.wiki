@@ -6,7 +6,7 @@ After we discussed what data we wanted to collect as a team, I started to think 
 
 ## Name
 
-Travellin.
+Travellin
 
 ## List of requirements
 
