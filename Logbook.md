@@ -6,3 +6,9 @@ Today I came up with the concept of my individual web app, I thought of the name
 
 I finished the design for my application, made a breakdown sketch for semantic HTML and started coding today.
 
+## Wednesday 07-02-2024
+
+Finished building the HTML, started making it responsive.
+
+## Saturday 10-02-2024
+
