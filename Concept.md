@@ -1,0 +1,34 @@
+# Design
+
+## Concept
+
+After we discussed what data we wanted to collect as a team, I started to think about my own individual web app. Our subject is travelling so my idea is to create a travel blog that gives people inspiration for their next trip. The idea is to blog my own travel experiences but also the items that are still on my bucketlist. By bringing these two together I hope to inspire visitors for their next trip. 
+
+## Name
+
+Travellin
+
+## List of requirements
+
+* Toggle button to switch between my experiences and my bucketlist items
+* Clickable cards
+* Popup with content
+
+## Sketches
+
+![IMG_1495](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/910ffa4c-109c-4d81-9a2b-0ceeef6676f0)
+![IMG_1496](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/fd12d5f1-beb7-4247-b368-014f9db598fc)
+![IMG_1497](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/b241eaba-1af8-4bbe-9107-6044fafaf8a1)
+![IMG_1498](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/4690c8d9-2184-45e1-a877-cbd360278843)
+
+## Wireframe
+
+![Frame 1](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/918df747-4be5-4178-8d40-efacac590768)
+![Frame 2](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/f36a7d5e-66c3-478d-9227-0aa6589481ca)
+![Frame 3](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/d29c900a-a70b-40d8-8d4f-507cb0959ffa)
+![Frame 4](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/648d449d-1c78-4f1e-b95e-fef8abd60f1c)
+![Frame 5](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/bc8ef178-c099-44ec-b1ff-36c40cc53ee4)
+
+## Design
+
+![design](https://github.com/lynnwolters/web-app-from-scratch-lynnwolters/assets/47858242/173e676a-3001-40be-b1ae-d490dbdf5054)
