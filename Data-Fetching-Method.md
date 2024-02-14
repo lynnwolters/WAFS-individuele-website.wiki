@@ -1,1 +1,3 @@
-/
+## Data fetching method
+
+I had some problems with using the data in other files. Because I wanted to make use of object oriented programming I had to export and import the functions / variables / parameters. I thought I could just import the class into the file I wanted to use but that didn't work. I logged a lot in the console and got a lot of undefined messages. I asked for help from Marten but unfortunately he didn't know the answer at that time. So after trying every possible solution I finally found it at the end of the day. Because I was fetching data in a different file I had to not only export the function but also bring the async await function with it. Everytime I want to fetch data it has to wait until there is a response, that response didn't come when I didn't bring the async await function to the other file which is very understandable. 🙃
