@@ -3,4 +3,4 @@ Before I started building I thought of what would be the best way to build this 
 
 <img width="409" alt="Scherm­afbeelding 2024-02-14 om 19 40 46" src="https://github.com/lynnwolters/WAFS-individuele-website/assets/47858242/32e832c8-fd77-4b7b-af32-81a343098552">
 
-<img width="541" alt="Scherm­afbeelding 2024-02-14 om 19 40 34 1" src="https://github.com/lynnwolters/WAFS-individuele-website/assets/47858242/b5af918a-a9f9-4c55-9007-7dd9a1a3ff78"
+<img width="541" alt="Scherm­afbeelding 2024-02-14 om 19 40 34 1" src="https://github.com/lynnwolters/WAFS-individuele-website/assets/47858242/b5af918a-a9f9-4c55-9007-7dd9a1a3ff78">
