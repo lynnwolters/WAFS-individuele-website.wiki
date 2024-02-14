@@ -35,5 +35,13 @@ Travellin
 
 # Development
 
+## Build method
+Before I started building I thought of what would be the best way to build this application. We had one requirement: it should be build with vanilla HTMl, CSS and JS. At my internship I learned object oriented programming. This is a nice way to communicate between files and exactly what I needed since I was planning to build dynamic pages and work with the same data in different files. I also had functions I wanted to break apart but that needed to communicate with each other. So I build a class named 'App' where I would initialize the other logic. I initialized the App class in the index.js which is connected to my index.html. The app will be initialized on DOMContentLoaded. So everytime there is a change in page the logic will reload so it will be available to use. 
+
+
+
 ## Data fetching method
 
+## Semantics
+
+## Accessibility 
