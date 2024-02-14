@@ -1,5 +1,3 @@
-## Accessibility 
-
 First of, I made sure to check the checklist of https://www.a11yproject.com/checklist/. I could check almost every checkbox except a few that I fixed later in the day. I also tested my app with the screenreader. I could read trough the app in a logical order and the descriptions were clear. Last but not the least I checked on color blindness with the Google Chrome extension Colorblindy. During this test I didn't find any elements that were hard to see. Check the test results below: 
 
 ### Monochromacy / Achromatopsia
