@@ -50,4 +50,8 @@ I had some problems with using the data in other files. Because I wanted to make
 
 For the semantics I really thought of what is the best HTML element I can use for what I want to build. Sometimes it was difficult to judge because there are moments where you don't really have the element for it. So when that happened I chose the best possible solution. I also made sure to validate the HTML which came out fine. There were a few errors and warnings but for the readability with the screenreader it would be better to keep the HTML elements I originally chose. I made sure that every alt tag was filled in, that there were no empty links and that I used a and button elements correctly. I also used as little divs as possible, only when I had to group a few items where a list or other HTLM element wasn't a logical solution. Because I almost only used semantic elements I also only used CSS selectors in my CSS files.
 
+<img width="1329" alt="Scherm­afbeelding 2024-02-14 om 19 55 18" src="https://github.com/lynnwolters/WAFS-individuele-website/assets/47858242/54b8d34e-ff56-4352-beba-25d284d347ab">
+
 ## Accessibility 
+
+First of, I made sure to check the checklist of https://www.a11yproject.com/checklist/. I could check almost every checkbox except a few that I fixed later in the day. I also tested my app with the screenreader. I could read trough the app in a logical order and the descriptions were clear.
